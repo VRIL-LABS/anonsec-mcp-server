@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Run secret scan
-        uses: trufflesecurity/trufflehog@188766766fd81cde66e5500b0db0379235637134
+        uses: trufflesecurity/trufflehog@f90c7909ae8a20565345396b9e142d427161bd82
         with:
           path: ./
           extra_args: --debug --only-verified
